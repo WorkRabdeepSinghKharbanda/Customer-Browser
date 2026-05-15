@@ -27,7 +27,7 @@ Customer-Browser/
 ```bash
 git clone https://github.com/WorkRabdeepSinghKharbanda/Customer-Browser.git
 cd Customer-Browser
-pip install PyQt5 PyQtWebEngine
+python3 -m pip install PyQt5 PyQtWebEngine
 python cusBrowser.py
 ```
 
